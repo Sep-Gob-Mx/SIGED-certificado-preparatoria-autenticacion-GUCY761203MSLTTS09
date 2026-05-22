@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-GUCY761203MSLTTS09
+GUCY761203MSLTTS09
